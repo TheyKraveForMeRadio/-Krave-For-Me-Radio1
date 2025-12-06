@@ -1,0 +1,9 @@
+
+/* Final Pro FX Glow */
+.pro-fx-glow {
+  box-shadow: 0 0 25px rgba(255,0,180,0.7), 0 0 50px rgba(120,0,255,0.5);
+  transition: 0.3s ease;
+}
+.pro-fx-glow:hover {
+  transform: scale(1.03);
+}
